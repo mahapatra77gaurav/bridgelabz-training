@@ -9,5 +9,4 @@ Daily practice and assignments from the Capgemini training.
 ## Daily log
 | Date | Branch | Work done | Issues faced |
 |---|---|---|---|
-| 23-12-2026 | dev | Initialized empty Maven project skeleton | None |
 | 23-12-2026 | feature/programming-element | Completed Level 1 (16) and Level 2 (12) practice programs | None |
