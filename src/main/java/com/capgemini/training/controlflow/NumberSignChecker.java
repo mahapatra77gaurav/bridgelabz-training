@@ -1,0 +1,29 @@
+package com.capgemini.training.controlflow;
+
+import java.util.Scanner;
+
+/**
+ * Checks whether a number is positive, negative, or zero.
+ *
+ * @author Gaurav
+ * @since 24-12-2026
+ */
+public class NumberSignChecker {
+    public static void main(String[] args) {
+        Scanner input = new Scanner(System.in);
+
+        // Read number from user
+        System.out.print("Enter a number: ");
+        int number = input.nextInt();
+
+        // Determine sign
+        if (number > 0) {
+            System.out.println("positive");
+        } else if (number < 0) {
+            System.out.println("negative");
+        } else {
+            System.out.println("zero");
+        }
+        input.close();
+    }
+}
